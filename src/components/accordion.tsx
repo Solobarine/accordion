@@ -29,8 +29,8 @@ const Accordion = ({ qa }: { qa: QA }) => {
       <div
         className={`transition-all duration-300 ease-in-out transform ${
           isOpen
-            ? "opacity-100 scale-100 h-auto p-3"
-            : "opacity-0 scale-95 h-0 overflow-hidden p-0"
+            ? "opacity-100 scale-100 h-auto py-3"
+            : "opacity-0 scale-95 h-0 overflow-hidden py-0"
         }`}
       >
         <p>{qa.answer}</p>
